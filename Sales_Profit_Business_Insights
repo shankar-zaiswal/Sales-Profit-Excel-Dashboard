@@ -1,0 +1,91 @@
+# Sales & Profit Dashboard - Business Insights
+
+## Executive Summary
+
+This dashboard provides a comprehensive analysis of sales performance, profitability, customer activity, and market distribution.
+
+It enables business leaders to monitor KPIs and identify opportunities for revenue growth.
+
+---
+
+# Key Insights
+
+## 1. Sales Performance
+
+The dashboard provides real-time visibility into total sales and sales trends.
+
+Business Value
+
+- Monitor business growth
+- Compare performance over time
+
+---
+
+## 2. Profitability Analysis
+
+Gross Margin KPI enables management to evaluate profitability alongside revenue.
+
+Business Value
+
+- Improve pricing strategy
+- Increase profit margins
+
+---
+
+## 3. Customer Analysis
+
+Top customer analysis identifies high-value customers.
+
+Business Value
+
+- Improve customer retention
+- Support targeted marketing
+
+---
+
+## 4. Brand Performance
+
+Brand-level analysis highlights the products contributing the highest revenue.
+
+Business Value
+
+- Optimize inventory planning
+- Improve product strategy
+
+---
+
+## 5. Regional Performance
+
+Market distribution identifies the strongest performing sales regions.
+
+Business Value
+
+- Allocate sales resources effectively
+- Identify expansion opportunities
+
+---
+
+## 6. Sales Trend Analysis
+
+Monthly and yearly trends reveal seasonal demand patterns.
+
+Business Value
+
+- Improve forecasting
+- Better inventory planning
+
+---
+
+# Recommendations
+
+- Focus on high-performing brands.
+- Strengthen customer engagement strategies.
+- Monitor regional performance regularly.
+- Use trend analysis for demand forecasting.
+- Continue automating reporting through Power Query.
+
+---
+
+# Conclusion
+
+This dashboard demonstrates how Microsoft Excel, combined with Power Query, Power Pivot, and DAX, can deliver enterprise-level business intelligence solutions for executive reporting and strategic decision-making.
