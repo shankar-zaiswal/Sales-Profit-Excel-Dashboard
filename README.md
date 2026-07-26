@@ -134,4 +134,4 @@ Sales-Profit-Analytics-Excel-Dashboard
 
 Hari Shankar Jaiswal
 
-Power BI | Excel BI | Power Query | Power Pivot | DAX | SQL
+Power Query | Power Pivot | DAX
